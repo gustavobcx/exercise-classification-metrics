@@ -100,7 +100,7 @@ Does the model output a probability (e.g., 0.8 or 80%)? If we change the positiv
 - **Y-axis (Sensitivity/Recall):** True Positive Rate.
 - **X-axis (1 - Specificity):** False Positive Rate.
 
-#### What is AUC?
+#### What is AUC (Area Under the Curve)?
 
 AUC is literally the area under this curve. It summarizes the entire ROC curve into a single number ranging from 0 to 1.
 
@@ -140,3 +140,10 @@ When a model reaches AUC 1.0 and 100% accuracy for one class, it is worth checki
 This diagonal line represents the performance of a model that makes decisions by chance (like flipping a coin).
 
 The farther the observed line (blue) is from the dashed line (toward the top-left corner), the better the model. In this example, it is at the maximum possible distance.
+
+## Further Reading & References
+
+* **[Google Machine Learning Crash Course - Classification](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall)**: An interactive and visual guide covering Accuracy, Precision, Recall, and the trade-offs between them.
+* **[Understanding ROC Curves and AUC](https://towardsdatascience.com/understanding-auc-roc-curve-68b2303cc9c5)**: A comprehensive breakdown of how to interpret model separability and the meaning of the Area Under the Curve.
+* **[The Trapezoidal Rule for AUC Calculation](https://en.wikipedia.org/wiki/Trapezoidal_rule)**: Technical background on the numerical integration method used in this project to compute the AUC score.
+* **[MNIST Dataset Official Page](http://yann.lecun.com/exdb/mnist/)**: Information about the handwritten digit database, its origins, and standard benchmarks.
